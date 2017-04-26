@@ -32,6 +32,10 @@ Pour avoir la liste des commandes client, taper *"man"*
 **A la racine** :  
 ``$ mvn test``
 
+### Pour regénérer la couverture de code :  
+**A la racine** :  
+``$ mvn prepare-package``
+
 
 ## Remarques  
 //like
