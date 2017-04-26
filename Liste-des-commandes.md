@@ -1,3 +1,5 @@
+# Liste des commandes
+
 **SET** : sauvegarde la valeur avec la clé   
 ``$ set <cle> <valeur> ``
 
