@@ -7,8 +7,8 @@
 ``$ get <cle> ``
 
 **INCREMENT** : incrémente d'une valeur donnée celle sauvegardée avec la clé. Incrémente de 1 si seule la clé est en paramètre   
-``$  increment <cle>``
-``$  increment <cle> <valeur> ``
+``$  increment <cle>``  
+``$  increment <cle> <valeur> ``  
 
 **LIST_ADD** : ajoute une valeur à la liste sauvegardée avec la clé. Créé une liste à la clé si elle n'existe pas déjà  
 ``$ list_add <cle> <valeur> ``
