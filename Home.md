@@ -1,10 +1,14 @@
 # Projet DevOps : **STOCKAGE CLÉ-VALEUR**  
 
 ## Fonctionnalités implémentées  
-1. Client-Serveur
-2. Multi clients pour un serveur
-3. Manipulation de structures complexes (listes, incr)
+1. Connexion client-serveur
+2. Plusieurs clients pour un serveur (multithread des clients)
+3. Manipulation de structures complexes (incrémentation, ajout/suppression dans une liste)
 4. Cache avec principe LRU (suppressions des plus anciennes données au profit des nouvelles)
+5. Manipulations de données basées sur le modèle Redis
+   * Basiques : set / get / remove
+   * Complexes : getAtIndex / incremente / list_add / list_remove
+
 
 ## Mise en place du projet  
 1. Utilisation de Maven pour compiler , executer, lancer les tests et faire la couverture de code.
@@ -14,11 +18,22 @@
 
 
 ## Utilisation de l'application : **Client-Serveur**  
-//blbl
+### Exécuter le projet :
+**Lancer le serveur** : aller dans le dossier Serveur et faire :    
+``$ mvn exec:java``
+
+**Lancer un client** : aller dans le dossier Client et faire :  
+``$ mvn exec:java``
+
+Pour avoir la liste des commandes client, taper *"man"*
+
+
+### Pour lancer les tests :  
+**A la racine** :  
+``$ mvn test``
+
 
 ### Remarques  
 //like
-
-
 
 
