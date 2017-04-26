@@ -7,12 +7,12 @@
 4. Cache avec principe LRU (suppressions des plus anciennes données au profit des nouvelles)
 5. Manipulations de données basées sur le modèle Redis
    * Basiques : set / get / remove
-   * Complexes : getAtIndex / incremente / list_add / list_remove
+   * Complexes : getAtIndex / increment / list_add / list_remove
 
 
 ## Mise en place du projet  
-1. Utilisation de Maven pour compiler , executer, lancer les tests et faire la couverture de code.
-2. Création de deux modules, un pour le client , un pour le serveur. Chaque module à son propre pom qui hérite du pom principale.
+1. Utilisation de Maven pour compiler , exécuter, lancer les tests et faire la couverture de code.
+2. Création de deux modules, un pour le client , un pour le serveur. Chaque module a son propre pom.xml qui hérite du pom.xml principal.
 3. Utilisation JUnit pour faire les tests.
 4. Utilisation Travis pour tester chaque push sur le dépot git.
 
@@ -37,7 +37,7 @@ Pour avoir la liste des commandes client, taper *"man"*
 ``$ mvn prepare-package``
 
 
-## Remarques  
-//like
+## Remarques éventuelles  
+
 
 
