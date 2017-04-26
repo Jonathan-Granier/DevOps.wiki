@@ -1,5 +1,4 @@
-# HOME  
-Projet DevOps : **STOCKAGE CLÉ-VALEUR**  
+# Projet DevOps : **STOCKAGE CLÉ-VALEUR**  
 
 ## Fonctionnalités implémentées  
 1. Client-Serveur
