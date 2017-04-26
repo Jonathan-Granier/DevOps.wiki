@@ -40,6 +40,6 @@ Pour avoir la liste des commandes client, taper *"man"*
 ## Remarques éventuelles  
 
 Il manque principalement la mise en place des tests client-serveur de manière automatique.  
-Il aurai falut faire un systeme avec 2 docker. Un pour le client , un pour le serveur. Avec des scripts qui lance des suites de commande et vérifie à chaque fois que le résultat attendu est le bon.  
+Il aurai falut faire un systeme avec 2 dockers. Un pour le client , un pour le serveur. Avec des scripts qui lance des suites de commande et vérifie à chaque fois que le résultat attendu est le bon.  
 On aurai pu aussi tester l'accés concurent avec plusieurs clients qui se connectent en même temps et qui essayent d'acceder et de modifier les même choses.   
 
