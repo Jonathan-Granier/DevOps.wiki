@@ -1,4 +1,4 @@
-**SET** : sauvegarde la valeur avec la clé 
+**SET** : sauvegarde la valeur avec la clé   
 ``$ set <cle> <valeur> ``
 
 **GET** : récupère la valeur sauvegardee avec la clé <cle>  
